@@ -1,0 +1,14 @@
+public/_redirects
+  h_12409abdc1dfcd 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c5ea790d89dd057c2a5a9980924d37ad6e019596",
+  "prompts": {},
+  "humans": {
+    "h_12409abdc1dfcd": {
+      "author": "Osamu Leal <osamuelleal@users.noreply.github.com>"
+    }
+  }
+}
