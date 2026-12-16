@@ -1,0 +1,21 @@
+package-lock.json
+  s_c24d4cc518856d::t_6780f90d917d89 1-8383
+package.json
+  s_c24d4cc518856d::t_45d396e5ecc5e9 1-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dc50eecbce4de025cc5399c39546230c1033a913",
+  "prompts": {},
+  "sessions": {
+    "s_c24d4cc518856d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "524da11a-857b-4bbe-a4e6-0ece29e7e251",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Osamu Leal <osamuelleal@users.noreply.github.com>"
+    }
+  }
+}
