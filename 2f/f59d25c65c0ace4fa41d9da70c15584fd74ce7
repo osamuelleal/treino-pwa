@@ -1,0 +1,14 @@
+README.md
+  h_12409abdc1dfcd 1,3,5,7-8,10-11,13-168,172,175,179,182-183,185,187-189,191-194,196-224,227-229,231,233-248,250-252,254-283
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2ff59d25c65c0ace4fa41d9da70c15584fd74ce7",
+  "prompts": {},
+  "humans": {
+    "h_12409abdc1dfcd": {
+      "author": "Osamu Leal <osamuelleal@users.noreply.github.com>"
+    }
+  }
+}
